@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adyamybrah16-commits.github.io/Tigrinya-World/sitemap.xml
